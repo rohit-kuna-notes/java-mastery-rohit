@@ -24,6 +24,10 @@ public class CharTest {
         char c1='p';
         String s1=String.valueOf(c1);
 
+        // Character to string
+        Character c01 = 'k';
+        String s01 = String.valueOf(c01);
+
         // String to char
         String s2="l";
         char c2=s2.charAt(0);
