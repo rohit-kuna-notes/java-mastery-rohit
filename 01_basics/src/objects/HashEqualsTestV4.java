@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 
-record EmployeeV4(int id, String name) {} // introduced in Java 17, has inbuilt equals and hashCode
+record EmployeeV4(int id, String name) {} // introduced in Java 16, has inbuilt equals and hashCode
 
 public class HashEqualsTestV4 {
     public static void main(String[] args){

@@ -1,11 +1,13 @@
 package numbers;
 
+import java.util.Objects;
+
 public class IntegerTest {
     public static void main(String[] args){
         // A. primitive to Object
         // int to Integer 
         // auto
-        int a= 100;
+        int a = 100;
         Integer A = a;
 
         // XXXX.valueOf(int x)
@@ -48,7 +50,7 @@ public class IntegerTest {
 
         // E. Check if two integers are equal
         // In case of primitives
-        boolean equalityRes1=3==7;
+        boolean equalityRes1=(3==7);
 
         // NOTE : 
         // a==b --> checks primitives
@@ -59,6 +61,7 @@ public class IntegerTest {
         Integer e1 = 100;
         Integer e2 = 100;
         boolean equalityRes=e1.equals(e2);
+        boolean equalityRes2=Objects.equals(e1, e2);
 
         // F. Compare
         /*
