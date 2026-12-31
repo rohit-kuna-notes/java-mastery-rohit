@@ -1,6 +1,8 @@
 package functional_interface;
 
 import java.util.function.Predicate;
+import java.util.function.BiPredicate;
+import java.util.function.UnaryOperator;
 import java.util.List;
 
 public class _1PredicateTest {
@@ -22,6 +24,10 @@ public class _1PredicateTest {
         Predicate<String> startsWithVOrEndswithL=startsWithV.or(endsWithL);
         System.out.println(startsWithVOrEndswithL.test("Paul"));
 
+        // using string functions
+        Predicate<String> startsWithA = (str)->str!=null && str.startsWith("A");
+        System.out.println(startsWithA.test("Anil"));
+
         // isEqual is a static method of Predicate interface
         // Predicate.isEqual() checks values (content), not object references.
         String a=new String("Here");
@@ -30,5 +36,10 @@ public class _1PredicateTest {
         Predicate<String> equalOrNot= Predicate.isEqual(b);
         System.out.println(equalOrNot.test(a));
 
+        // BiPredicate
+        BiPredicate<Integer,String> withinLengthLimit = (limit,str)->str.length()==limit;
+        System.out.println(withinLengthLimit.test(3, "pul"));
+
+        
     }
 }
